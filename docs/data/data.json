@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-29T00:11:55.580Z",
+  "fetchedAt": "2026-11-29T16:04:17.582Z",
   "goldSilver": {
-    "gold": 3650,
-    "silver": 43.23,
+    "gold": 3668.5,
+    "silver": 43.702,
     "date": "2026-11-29"
   },
   "goldHist": null,
@@ -101,7 +101,7 @@
     },
     {
       "date": "2026-11-29",
-      "value": 59277.4
+      "value": 59972.9
     }
   ],
   "cpiRaw": [
