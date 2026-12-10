@@ -1,6 +1,10 @@
 {
-  "fetchedAt": "2026-12-10T08:01:07.853Z",
-  "goldSilver": null,
+  "fetchedAt": "2026-12-10T23:51:04.697Z",
+  "goldSilver": {
+    "gold": 3666.47998,
+    "silver": 43.032001,
+    "date": "2026-12-10"
+  },
   "goldHist": null,
   "btcRaw": [
     {
@@ -101,14 +105,10 @@
     },
     {
       "date": "2026-12-10",
-      "value": 48434.6
+      "value": 46968.4
     }
   ],
   "cpiRaw": [
-    {
-      "date": "2020-03-01",
-      "value": 258.076
-    },
     {
       "date": "2020-04-01",
       "value": 256.032
@@ -420,6 +420,10 @@
     {
       "date": "2026-10-01",
       "value": 337.476
+    },
+    {
+      "date": "2026-11-01",
+      "value": 337.196
     }
   ],
   "m2Raw": [
@@ -1067,12 +1071,12 @@
     }
   ],
   "dxyLive": {
-    "value": 101.77,
-    "date": "2026-12-09"
+    "value": 101.85,
+    "date": "2026-12-10"
   },
   "sources": {
-    "gold": "fallback",
-    "silver": "fallback",
+    "gold": "gold-api.com",
+    "silver": "gold-api.com",
     "btc": "kraken",
     "cpi": "fred",
     "m2": "fred",
