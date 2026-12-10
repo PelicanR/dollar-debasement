@@ -1,10 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T22:10:52.700Z",
-  "goldSilver": {
-    "gold": 3832.580078,
-    "silver": 47.010502,
-    "date": "2026-12-09"
-  },
+  "fetchedAt": "2026-12-10T08:01:07.853Z",
+  "goldSilver": null,
   "goldHist": null,
   "btcRaw": [
     {
@@ -104,8 +100,8 @@
       "value": 59538
     },
     {
-      "date": "2026-12-09",
-      "value": 50130.5
+      "date": "2026-12-10",
+      "value": 48434.6
     }
   ],
   "cpiRaw": [
@@ -1075,8 +1071,8 @@
     "date": "2026-12-09"
   },
   "sources": {
-    "gold": "gold-api.com",
-    "silver": "gold-api.com",
+    "gold": "fallback",
+    "silver": "fallback",
     "btc": "kraken",
     "cpi": "fred",
     "m2": "fred",
