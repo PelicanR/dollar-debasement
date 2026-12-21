@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-20T22:05:26.423Z",
+  "fetchedAt": "2026-12-21T16:43:02.601Z",
   "goldSilver": {
-    "gold": 3657.75,
-    "silver": 42.906502,
-    "date": "2026-12-20"
+    "gold": 3626.719971,
+    "silver": 42.153,
+    "date": "2026-12-21"
   },
   "goldHist": null,
   "btcRaw": [
@@ -104,8 +104,8 @@
       "value": 59538
     },
     {
-      "date": "2026-12-20",
-      "value": 46418.6
+      "date": "2026-12-21",
+      "value": 45151.1
     }
   ],
   "cpiRaw": [
@@ -1071,8 +1071,8 @@
     }
   ],
   "dxyLive": {
-    "value": 102.72,
-    "date": "2026-12-18"
+    "value": 102.76,
+    "date": "2026-12-21"
   },
   "sources": {
     "gold": "gold-api.com",
